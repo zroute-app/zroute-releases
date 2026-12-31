@@ -1,8 +1,8 @@
-# Z Route App
+# Z Route Tools
 
-[**Скачать последнюю версию**](https://github.com/zroute-app/zroute-releases/releases/latest/download/ZRouteApp.zip)
+[**Скачать последнюю версию**](https://github.com/zroute-app/zroute-releases/releases/latest/download/ZRouteTools.zip)
 
-1. Распакуйте папку в удобное место и запустите «Z Route App.exe».
+1. Распакуйте папку в удобное место и запустите «Z Route Tools.exe».
 2. Если Windows предупредит о неизвестном издателе: «Подробнее» → «Выполнить в любом случае».
 3. Нужен компонент Microsoft Edge WebView2 — на Windows 11 и обновлённой Windows 10 он уже есть. Если его нет, программа подскажет и даст ссылку.
 
